@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live from the SIWES Defense | Eyetu Kingsley</title>
+  <meta name="description" content="A page built and put online live during my SIWES defense, to show how a website goes from code to the internet in seconds.">
+  <link rel="canonical" href="https://siwes-live-demo.vercel.app/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #1c1917; --paper: #faf7f2; --accent: #0f6b47; --muted: #6b6259; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Hanken Grotesk", Georgia, serif; font-size: 18px; line-height: 1.6; }
+    main { max-width: 640px; margin: 0 auto; padding: 56px 24px 72px; }
+    .tag { display: inline-block; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+    h1 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: clamp(34px, 8vw, 52px); line-height: 1.1; margin: 12px 0 28px; }
+    .message { background: var(--accent); color: #fff; border-radius: 14px; padding: 22px 24px; font-size: 22px; font-weight: 600; margin-bottom: 36px; }
+    .message small { display: block; font-size: 14px; font-weight: 400; opacity: .8; margin-bottom: 6px; }
+    h2 { font-family: "Fraunces", Georgia, serif; font-size: 24px; margin: 0 0 12px; }
+    ol { padding-left: 22px; margin: 0 0 36px; }
+    li { margin-bottom: 10px; }
+    footer { border-top: 1px solid #e4ddd3; padding-top: 18px; font-size: 15px; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">Version 1</span>
+    <h1>Hello from the SIWES defense room</h1>
+
+    <div class="message">
+      <small>Today's message</small>
+      Welcome to my practical session.
+    </div>
+
+    <h2>How this page got onto your phone</h2>
+    <ol>
+      <li>I wrote the page in code on my laptop.</li>
+      <li>I saved the change to GitHub, which keeps every version of my code.</li>
+      <li>Vercel saw the change, built the page and put it online, all in a few seconds.</li>
+    </ol>
+
+    <footer>
+      Built by Eyetu Kingsley for my SIWES defense.
+      See also my <a href="https://kingsley-chat-a-governor.vercel.app">Chat-a-Governor demo</a>.
+    </footer>
+  </main>
+</body>
+</html>
