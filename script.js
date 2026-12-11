@@ -2,13 +2,13 @@
 
 const result = document.getElementById("result");
 const score = document.getElementById("score");
-let answered = false; // each phone answers once
+let answered = false; // only a phone's first answer is saved
 
 async function answer(button, isRight) {
+  button.className = isRight ? "wrong" : "right";
+  result.textContent = isRight ? "Correct!" : "Not quite, try again.";
   if (answered) return;
   answered = true;
-  button.className = isRight ? "wrong" : "right";
-  result.textContent = isRight ? "Correct!" : "Not quite, it is JavaScript.";
   // save it in the answers table (is_right)
   await db.from("answers").insert({ is_right: isRight });
 }
