@@ -4,6 +4,7 @@ async function answer(button, isRight) {
   button.className = isRight ? "wrong" : "right";
   result.textContent = isRight ? "Correct!" : "Not quite, try again.";
   // save it in the answers table (is_right)
+  await db.from("answers").insert({ is_right: isRight });
 }
 
 async function showScore() {
