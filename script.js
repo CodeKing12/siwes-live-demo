@@ -1,5 +1,8 @@
 // The quiz: mark the tapped button, save the answer, then show the room's score.
 
+const result = document.getElementById("result");
+const score = document.getElementById("score");
+
 async function answer(button, isRight) {
   button.className = isRight ? "wrong" : "right";
   result.textContent = isRight ? "Correct!" : "Not quite, try again.";
