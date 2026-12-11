@@ -183,6 +183,13 @@ section { margin: 0 0 44px; }
   animation: shake 0.4s;
 }
 
+#score {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: var(--accent);
+}
+
 @keyframes pop { 50% { transform: scale(1.04); } }
 @keyframes shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
 
