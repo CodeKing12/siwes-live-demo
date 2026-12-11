@@ -2,6 +2,7 @@
       .quiz { border: 2px solid var(--accent); padding: 20px; margin: 0 0 44px; }
       .quiz .tag { color: var(--accent); }
       .answers { display: grid; gap: 10px; }
+      @media (min-width: 800px) { .answers { grid-template-columns: repeat(3, 1fr); } }
       .answers button { background: var(--paper); color: var(--ink); border: 2px solid var(--ink); text-align: left; }
       .answers button.right { background: var(--accent); border-color: var(--accent); color: #fff; }
       .answers button.wrong { border-color: #c62828; color: #c62828; animation: shake .4s; }
